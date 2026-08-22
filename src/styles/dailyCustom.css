@@ -1,0 +1,30 @@
+/* Daily.co Prebuilt UI Custom Styling to match HeiDoctor UI */
+
+/* These styles will be injected into the Daily.co iframe */
+/* Note: Daily.co uses shadow DOM, so we need to use CSS variables and target specific classes */
+
+/* Daily.co CSS Variables - Customize colors to match HeiDoctor theme */
+:root {
+  /* Primary colors matching HeiDoctor */
+  --daily-primary: #70C1E3; /* hola-secondary */
+  --daily-primary-dark: #023c69; /* hola-primary */
+  --daily-success: #34B233; /* hola-success */
+  --daily-text: #1C1C1E; /* text-main */
+  --daily-text-secondary: #555; /* text-grey */
+  --daily-bg: rgba(255, 255, 255, 0.9); /* white/90 */
+  --daily-border-radius: 16px; /* Match app's border radius */
+}
+
+/* Target Daily.co iframe content */
+iframe[id*="daily"] {
+  border-radius: 16px !important;
+}
+
+/* Note: Since Daily.co Prebuilt UI is in an iframe with shadow DOM,
+   we can't directly style it with external CSS. However, we can:
+   1. Use Daily.co's theme configuration (if available)
+   2. Wrap the iframe in a styled container
+   3. Use Daily.co's CSS variable support (if available)
+   
+   For now, we'll style the container and add custom CSS injection if possible.
+*/
